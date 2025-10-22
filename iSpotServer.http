@@ -1,0 +1,6 @@
+@iSpotServer_HostAddress = http://localhost:5053
+
+GET {{iSpotServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
